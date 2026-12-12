@@ -1,5 +1,8 @@
 {
   "name": "browser",
+  "manifestVersion": 1,
+  "wefter": ">=1.0 <2",
+  "platforms": ["android", "ios"],
   "permissions": {
     "android": [],
     "ios": {}
